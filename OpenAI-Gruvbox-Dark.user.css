@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           OpenAI-Gruvbox-Dark
 @namespace      github.com/Css-Styles-Styles/OpenAI-Gruvbox-Dark
-@version        1.0.7
+@version        1.0.8
 @description    A new userstyle
 @author         Me
 @preprocessor   stylus
@@ -484,7 +484,7 @@
 	/* 5. Core Styles (Refactored with Nesting, Font Smoothing, and Micro-interactions) */
 
 	/* Dark Theme Colors (Existing) */
-	.dark {
+	/* .dark {
 		--text-primary: #f9f5d7 !important;
 		--text-secondary: #98971a !important;
 		--text-tertiary: #665c54 !important;
@@ -502,13 +502,18 @@
 		--sidebar-surface-tertiary: #504d08 !important;
 		--link: #7ab7ff !important;
 		--link-hover: #5e83b3 !important;
+	} */
+
+
+	/* Backgound color of the entire app page backgournd  */
+	html ,  body {
+		background-color: var(--bg-def-dark) !important;
 	}
 
 	/* Hide suggestions (Existing) */
 	.dark .dark\:text-gray-500,
 	button.relative.flex.w-40.flex-col.gap-2.rounded-2xl.border.px-3.pb-4.pt-3.shadow-xxs.transition.enabled\:hover\:bg-token-main-surface-secondary.disabled\:cursor-not-allowed {
 		--tw-text-opacity: 1 !important;
-		color: #7c6f64 !important;
 		display: none !important;
 	}
 
@@ -533,15 +538,7 @@
 		background-color: var(--bg1-dark) !important;
 	}
 
-
-	/* Send Message button (Existing) */
-	.icon-2xl {
-		background: var(--shadow-bg) !important ;
-		border-radius: 12px !important ;
-		border : solid 2px var(--bg3-dark) !important ;
-		color: var(--dim-green) !important;
-	}
-
+	/* Send Message button (Existing) */	.icon-2xl {		background: var(--shadow-bg) !important ;		border-radius: 12px !important ;		border : solid 2px var(--bg_red) !important ;		color: var(--dim-green) !important;	}
 	/* Advanced Voice Button backgound Icon (Existing) */
 	div.absolute.inset-0.flex.items-center.justify-center{
 		background: var(--shadow-bg) !important ;
